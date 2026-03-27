@@ -1,0 +1,4 @@
+﻿Clean started at 14:33...
+1>------ Clean started: Project: Circles, Configuration: Debug x64 ------
+========== Clean: 1 succeeded, 0 failed, 0 skipped ==========
+========== Clean completed at 14:33 and took 00.521 seconds ==========
